@@ -4,6 +4,7 @@ This is a console-based application that allows users to **encrypt and decrypt m
 
 ---
 
+
 ## 📜 Supported Ciphers
 
 1. **Affine Cipher**  
